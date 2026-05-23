@@ -1,0 +1,7 @@
+piper_act_model/
+piper_act/piper_act_model/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.safetensors
